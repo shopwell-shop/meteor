@@ -1,5 +1,14 @@
 # meteor-docs
 
+## 0.0.17
+
+### Patch Changes
+
+- Updated dependencies [[`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739)]:
+  - @shopwell-ag/meteor-component-library@5.13.0
+  - @shopwell-ag/meteor-icon-kit@5.14.0
+  - @shopwell-ag/meteor-tokens@1.5.0
+
 ## 0.0.16
 
 ### Patch Changes

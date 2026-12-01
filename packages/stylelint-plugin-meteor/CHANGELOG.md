@@ -1,5 +1,12 @@
 # @shopwell-ag/stylelint-plugin-meteor
 
+## 6.0.0
+
+### Patch Changes
+
+- Updated dependencies [[`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739)]:
+  - @shopwell-ag/meteor-tokens@1.5.0
+
 ## 5.0.2
 
 ### Patch Changes

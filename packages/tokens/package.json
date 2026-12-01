@@ -1,6 +1,6 @@
 {
   "name": "@shopwell-ag/meteor-tokens",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "description": "Design Tokens for the Meteor Design System used at shopwell",
   "repository": {
     "type": "git",

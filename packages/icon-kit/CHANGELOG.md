@@ -1,5 +1,19 @@
 # CHANGELOG.md
 
+## 5.14.0
+
+### Minor Changes
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Added multiple icons:
+  `regular-vector-graphics`
+  `regular-zipper`
+  `solid-vector-graphics`
+  `solid-zipper`
+
+### Patch Changes
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Accept Figma personal access tokens with any prefix in `FIGMA_TOKEN`. Newer tokens start with `figp_` and were rejected by the `figd_` check
+
 ## 5.13.1
 
 ### Patch Changes
