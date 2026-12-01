@@ -37,10 +37,10 @@ const { t } = useI18n({
       dark: "Dark",
       system: "System",
     },
-    de: {
-      light: "Hell",
-      dark: "Dunkel",
-      system: "System",
+    zh: {
+      light: "浅色",
+      dark: "深色",
+      system: "跟随系统",
     },
   },
 });

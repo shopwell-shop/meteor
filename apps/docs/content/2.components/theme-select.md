@@ -47,7 +47,7 @@ The [**useTheme**](/utilities/composables/use-theme) composable resolves the `sy
 
 - **Theme Select** accepts and emits one of three values through `modelValue`: `"light"`, `"dark"`, or `"system"`, and defaults to `"system"`.
 - The component is purely presentational. Resolving `system`, writing `data-theme`, and persisting the choice is the host's responsibility, which [**useTheme**](/utilities/composables/use-theme) handles out of the box.
-- Option labels are localized (English and German) through the library's i18n setup.
+- Option labels are localized (English and Simplified Chinese) through the library's i18n setup.
 - Additional [**Select**](/components/select) props such as `small` or `error` fall through to the underlying select.
 
 ## Accessibility

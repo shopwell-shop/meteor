@@ -25,7 +25,7 @@ function sampleItems(current?: string): NavItem[] {
     route("Dashboard", "sw.dashboard.index", current),
     {
       label: "Products",
-      icon: "regular-products",
+      icon: "products",
       children: [
         route("Overview", "sw.product.index", current, [
           route("Reviews", "sw.review.index", current, [
@@ -160,6 +160,23 @@ describe("mt-nav", () => {
       );
       expect(getRowLabel("Dashboard").closest(".mt-nav__link")).not.toHaveAttribute("aria-current");
       expect(getRowLabel("Products").closest(".mt-nav__link")).not.toHaveAttribute("aria-current");
+    });
+
+    it.each(["products", "solid-products"])(
+      "shows the icon %s in the regular style on an inactive row",
+      (icon) => {
+        renderNav({ sections: [{ items: [{ label: "Products", icon, to: { name: "sw" } }] }] });
+
+        expect(screen.getByTestId("mt-icon__regular-products")).toBeInTheDocument();
+      },
+    );
+
+    it("shows the icon in the solid style on the row holding the active row", async () => {
+      renderNav({ sections: sampleSections("sw.category.index") });
+
+      await waitFor(() =>
+        expect(screen.getByTestId("mt-icon__solid-products")).toBeInTheDocument(),
+      );
     });
 
     it("marks a closed branch with aria-current true in place of the active row it hides", async () => {
@@ -360,17 +377,17 @@ describe("mt-nav", () => {
   });
 
   describe("row ids", () => {
-    function translatedSections(de: boolean): NavSection[] {
+    function translatedSections(zh: boolean): NavSection[] {
       return [
         {
           items: [
             {
               id: "products",
-              label: de ? "Produkte" : "Products",
+              label: zh ? "商品" : "Products",
               children: [
                 {
                   id: "overview",
-                  label: de ? "Übersicht" : "Overview",
+                  label: zh ? "概览" : "Overview",
                   to: { name: "sw.product.index" },
                 },
               ],
@@ -388,7 +405,7 @@ describe("mt-nav", () => {
 
       await rerender({ sections: translatedSections(true) });
 
-      expect(getRowLabel("Übersicht")).toBeVisible();
+      expect(getRowLabel("概览")).toBeVisible();
     });
   });
 

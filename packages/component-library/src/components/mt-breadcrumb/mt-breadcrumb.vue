@@ -165,9 +165,9 @@ const { t } = useI18n({
       ariaLabel: "Breadcrumb",
       hiddenLevels: "Show {count} hidden level | Show {count} hidden levels",
     },
-    de: {
-      ariaLabel: "Brotkrumennavigation",
-      hiddenLevels: "{count} ausgeblendete Ebene anzeigen | {count} ausgeblendete Ebenen anzeigen",
+    zh: {
+      ariaLabel: "面包屑导航",
+      hiddenLevels: "显示 {count} 个隐藏层级",
     },
   },
 });

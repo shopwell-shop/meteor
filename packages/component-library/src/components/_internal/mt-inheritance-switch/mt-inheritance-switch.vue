@@ -49,11 +49,11 @@ const { t } = useI18n({
       linkInheritance: "Link inheritance",
       unlinkInheritance: "Unlink inheritance",
     },
-    de: {
-      tooltipRemoveInheritance: "Vererbung entfernen",
-      tooltipRestoreInheritance: "Vererbung wiederherstellen",
-      linkInheritance: "Vererbung verknüpfen",
-      unlinkInheritance: "Vererbung trennen",
+    zh: {
+      tooltipRemoveInheritance: "取消继承",
+      tooltipRestoreInheritance: "恢复继承",
+      linkInheritance: "启用继承",
+      unlinkInheritance: "解除继承",
     },
   },
 });

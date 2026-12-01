@@ -186,8 +186,8 @@ export default defineComponent({
   setup() {
     const { t } = useI18n({
       messages: {
-        de: {
-          "select-placeholder": "Auswählen...",
+        zh: {
+          "select-placeholder": "请选择…",
         },
         en: {
           "select-placeholder": "Select...",

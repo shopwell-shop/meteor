@@ -41,6 +41,13 @@ export async function importDateFnsLocaleModule(path: string): Promise<Locale | 
   }
 
   try {
+    if (path === "zh" || path === "zh-CN") {
+      return resolveDateFnsLocaleModule("zh-CN", await import("date-fns/locale/zh-CN"));
+    }
+    if (path === "en-GB") {
+      return resolveDateFnsLocaleModule(path, await import("date-fns/locale/en-GB"));
+    }
+
     const localeModule = (await import(
       /* @vite-ignore */
       `date-fns/locale/${path}`

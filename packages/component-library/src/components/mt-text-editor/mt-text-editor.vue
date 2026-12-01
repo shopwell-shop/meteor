@@ -249,31 +249,30 @@ const { t } = useI18n({
         },
       },
     },
-    de: {
+    zh: {
       "mt-text-editor": {
         buttons: {
-          "switch-to-code": "In den Code-Modus wechseln",
-          "switch-to-visual": "In den visuellen Modus wechseln",
-          "toggle-fullscreen": "Vollbildmodus umschalten",
+          "switch-to-code": "切换到代码模式",
+          "switch-to-visual": "切换到可视化模式",
+          "toggle-fullscreen": "切换全屏",
         },
         footer: {
-          characters: "{characters} Zeichen",
+          characters: "{characters} 个字符",
         },
         diff: {
-          title: "Codeänderungen erforderlich",
+          title: "需要调整代码",
           subtitle:
-            "Das Bearbeiten im visuellen Modus erfordert Änderungen an deinem Code. Einige Teile können entfernt oder neuer Code hinzugefügt werden, um die Kompatibilität sicherzustellen.",
-          accept: "Änderungen anwenden",
-          cancel: "Im Code-Modus fortfahren",
+            "切换到可视化编辑需要调整代码。为了兼容，部分内容可能会被移除，也可能会添加新代码。",
+          accept: "应用更改",
+          cancel: "继续使用代码模式",
           headlines: {
-            current: "Dein Code",
-            new: "Mit angewandten Änderungen",
+            current: "当前代码",
+            new: "更改后的代码",
           },
         },
         gate: {
-          message:
-            "Dieser Editor enthält benutzerdefinierten Code, der im visuellen Modus nicht vollständig unterstützt wird.",
-          showDiff: "Code anzeigen",
+          message: "此编辑器包含可视化模式无法完全支持的自定义代码。",
+          showDiff: "查看代码",
         },
       },
     },
