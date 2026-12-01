@@ -1,6 +1,6 @@
 {
   "name": "@shopwell-ag/stylelint-plugin-meteor",
-  "version": "5.0.2",
+  "version": "6.0.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/shopwell-shop/meteor.git"

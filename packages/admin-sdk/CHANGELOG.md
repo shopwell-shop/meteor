@@ -1,5 +1,13 @@
 # Changelog
 
+## 6.17.0
+
+### Minor Changes
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2) Thanks [@xgll7](https://github.com/xgll7)! - Add the `analytics.dashboards.changed.v1` service event contract to the internal service bridge. Copilot publishes it to the Analytics frame with the location ID `sw-main-hidden` after it changed charts or dashboards, so Analytics can reload them. The request is an object without required fields; unknown fields are accepted so that optional fields can be added to v1 later. The response uses the shared `{ status, message? }` schema. `SERVICE_ORIGINS.ANALYTICS` now points to `https://app.swag-analytics.apps.shopwell.cn`, the origin the Analytics Administration frames are loaded from.
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2) Thanks [@xgll7](https://github.com/xgll7)! - Add an optional `options` argument with a `timeout` (milliseconds, default 7000, at most 60000) to `search`, `get`, `save`, `clone`, `saveAll` and `delete` of `data.repository()`, for requests that need longer than the 7 second default. The message sent to the Administration is unchanged, and a timeout still does not cancel the request there. Repositories that `useRepository()` / `getRepository()` take from a `repositoryFactory` ignore the option. `send()` now also clears its timer when answered and stops listening once it timed out.
+
 ## 6.16.0
 
 ### Minor Changes

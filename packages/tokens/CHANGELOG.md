@@ -1,5 +1,11 @@
 # @shopwell-ag/meteor-tokens
 
+## 1.5.0
+
+### Minor Changes
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Add hover and pressed color tokens for primary text in light and dark themes.
+
 ## 1.4.2
 
 ### Patch Changes

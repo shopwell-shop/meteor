@@ -1,5 +1,36 @@
 # Changelog
 
+## 5.13.0
+
+### Minor Changes
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2) Thanks [@xgll7](https://github.com/xgll7)! - Add the `mt-scroll-area` component, a scroll container that fades its content out at the edges while there is more to scroll, with the scrollbar hidden by default and the native scrollbar available through the `scrollbar` prop
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Add the `mt-stepper` component, which shows the steps of a multi-step process in a vertical or horizontal list and marks them as completed, current, or upcoming. It only displays progress: the page passes the current step and moves it with its own controls.
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Components now set the style of the icons passed to them: `mt-banner`, `mt-badge` and the field hints always show solid icons, `mt-empty-state` and `mt-action-menu-item` regular ones, and the rows of `mt-nav` regular icons that turn solid while active. Icon names work with or without a style, such as `cog` or `regular-cog`
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Add the `plainDate` prop to `mt-datepicker`. With `date-type="date"` and `plain-date` the picker reads and emits the plain calendar day as `yyyy-MM-dd`, for example `2000-01-15`, independent of the `time-zone` and of the browser. Use it for days that are the same everywhere, such as birthdays. Pass the value as a `yyyy-MM-dd` string, because a Date object is read as its day on the user's clock. Without it, the picker keeps its current value, so existing pickers are unchanged.
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2) Thanks [@xgll7](https://github.com/xgll7)! - Deprecate `mt-toast` and its `Toast` type. They will be removed in the next major version. Use `mt-snackbar` with the `useSnackbar` composable instead. The Toast docs page lists how each Toast field maps to a Snackbar option.
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Add a `neutral` variant to `mt-link`. It renders the link in the primary text color for places where the brand color would compete with the surrounding content. The underline stays, and the color changes to the new `--color-text-primary-hover` token on hover and while pressed.
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2) Thanks [@xgll7](https://github.com/xgll7)! - Add an `onClick` handler to the `mt-snackbar` link, so a snackbar can offer follow-up actions such as `Undo` or `Retry` that do not navigate. `link.url` is now optional, and a link without `url` renders as a button. Clicking the link now closes the snackbar and runs `onClick` if present. Code that reads `Snackbar["link"]["url"]` as a `string` needs to handle `undefined`.
+
+### Patch Changes
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Provide Simplified Chinese component messages and bundle the built-in Chinese and British English date picker locales.
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Fix `mt-modal` pulling focus away from the content of an `mt-floating-ui` that is opened inside the modal. The floating content is teleported to `<body>`, so the modal's focus trap treated it as outside and inputs in it could not be focused or typed into. An open `mt-floating-ui` now adds its content to the focus trap of the enclosing modal, which also covers `mt-popover` and other components built on it.
+
+- [#19](https://github.com/shopwell-shop/meteor/pull/19) [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739) Thanks [@xgll7](https://github.com/xgll7)! - Fix `mt-tabs` throwing a render error when the active item is added to `items` after mount, for example when a tab only appears once the page data has loaded.
+
+- Updated dependencies [[`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739), [`a39d4e6`](https://github.com/shopwell-shop/meteor/commit/a39d4e62c5feaf8e0d5010095699a6aadad684b2), [`4f19a67`](https://github.com/shopwell-shop/meteor/commit/4f19a67eda0fd1294ed262711340ab7514dc8739)]:
+  - @shopwell-ag/meteor-admin-sdk@6.17.0
+  - @shopwell-ag/meteor-icon-kit@5.14.0
+  - @shopwell-ag/meteor-tokens@1.5.0
+
 ## 5.12.0
 
 ### Minor Changes
