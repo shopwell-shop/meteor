@@ -264,10 +264,10 @@ const { copy, copied } = useClipboard();
 
 const { t } = useI18n({
   messages: {
-    de: {
-      copyTooltip: "URL in Zwischenablage kopieren",
-      copyButtonDescription: "URL in Zwischenablage kopieren",
-      copyButtonDescriptionValueCopied: "URL in Zwischenablage kopiert",
+    zh: {
+      copyTooltip: "复制链接",
+      copyButtonDescription: "复制链接",
+      copyButtonDescriptionValueCopied: "链接已复制",
     },
     en: {
       copyTooltip: "Copy URL to clipboard",

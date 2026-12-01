@@ -105,7 +105,7 @@ export default defineNuxtPlugin((nuxtApp) => {
     fallbackLocale: "en",
     messages: {
       en: {},
-      de: {},
+      zh: {},
     },
     allowComposition: true,
   });

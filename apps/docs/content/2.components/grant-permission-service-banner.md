@@ -29,7 +29,7 @@ import { MtGrantPermissionServiceBanner } from "@shopwell-ag/meteor-component-li
 - The banner manages its own visibility through the [`useServicePermission`](/utilities/composables/use-service-permission) composable: it renders only while permissions still need to be granted and hides itself after a successful grant.
 - Clicking the primary action runs the grant flow and emits `grant-success` on success or `grant-error` with the error on failure.
 - The more-info action opens the Shopwell Services documentation in a new tab and emits `more-info`.
-- Title, description, and action labels are built in and localized (English and German); they cannot be overridden.
+- Title, description, and action labels are built in and localized (English and Simplified Chinese); they cannot be overridden.
 - The layout adapts to the width of its container, switching from a stacked to a horizontal arrangement as space allows.
 
 ## Related

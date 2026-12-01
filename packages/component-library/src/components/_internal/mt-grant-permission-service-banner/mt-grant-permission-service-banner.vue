@@ -83,13 +83,13 @@ import { dispatch } from "@shopwell-ag/meteor-admin-sdk/es/telemetry";
 
 const { t } = useI18n({
   messages: {
-    de: {
-      title: "Berechtigung erteilen, um diesen Service zu aktivieren.",
-      description: "Es werden nur die für die Funktion erforderlichen Daten abgerufen.",
-      grantLabel: "Berechtigungen erteilen",
-      grantLongLabel: "Erlauben & aktivieren",
-      moreInfo: "Weitere Informationen",
-      moreInfoUrl: "https://docs.shopwell.cn/de/shopwell-6-de/shopwell-services",
+    zh: {
+      title: "授予权限以启用此服务",
+      description: "仅获取此功能所需的数据。",
+      grantLabel: "授予权限",
+      grantLongLabel: "允许并启用",
+      moreInfo: "了解更多",
+      moreInfoUrl: "https://docs.shopwell.cn/en/shopwell-6-en/shopwell-services",
     },
     en: {
       title: "Grant permissions to activate this service.",

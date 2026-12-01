@@ -86,8 +86,8 @@ const { t } = useI18n({
     en: {
       navigationLabel: "Main navigation",
     },
-    de: {
-      navigationLabel: "Hauptnavigation",
+    zh: {
+      navigationLabel: "主导航",
     },
   },
 });

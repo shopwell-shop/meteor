@@ -73,9 +73,9 @@ const { t } = useI18n({
       is: "is",
       removeButton: "Remove filter",
     },
-    de: {
-      is: "ist",
-      removeButton: "Filter entfernen",
+    zh: {
+      is: "等于",
+      removeButton: "移除筛选条件",
     },
   },
 });

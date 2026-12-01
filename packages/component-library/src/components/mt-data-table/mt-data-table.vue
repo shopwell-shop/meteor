@@ -1082,39 +1082,38 @@ export default defineComponent({
             tooltip: "Reload",
           },
         },
-        de: {
-          itemsPerPage: "Einträge pro Seite",
+        zh: {
+          itemsPerPage: "每页条数",
           filter: {
-            numberOfResults:
-              "Keine Einträge gefunden | Ein Eintrag gefunden | {n} Einträge gefunden",
-            addFilter: "Filter hinzufügen",
-            fetchingFilteredResults: "Filterergebnisse werden geladen...",
+            numberOfResults: "未找到结果 | 找到 1 条结果 | 找到 {n} 条结果",
+            addFilter: "添加筛选条件",
+            fetchingFilteredResults: "正在加载筛选结果…",
           },
           columnSettings: {
-            sortAscending: "Aufsteigend sortieren",
-            sortDescending: "Absteigend sortieren",
-            hideColumn: "Spalte ausblenden",
+            sortAscending: "升序排列",
+            sortDescending: "降序排列",
+            hideColumn: "隐藏列",
           },
           addColumnIndicator: {
-            popoverTitle: "Spalteninhalt hinzufügen",
-            tooltipMessage: "Spalte hinzufügen",
+            popoverTitle: "添加列内容",
+            tooltipMessage: "添加列",
           },
           contextButtons: {
-            edit: "Bearbeiten",
-            delete: "Löschen",
+            edit: "编辑",
+            delete: "删除",
           },
           emptyState: {
-            headline: "Füge dein erstes Element hinzu",
-            description: "Aktuell sind noch keine Elemente vorhanden.",
+            headline: "添加第一条记录",
+            description: "暂无记录。",
           },
           bulkEdit: {
-            itemsSelected: "1 Element ausgewählt | {n} Elemente ausgewählt",
-            edit: "Bearbeiten",
-            delete: "Löschen",
+            itemsSelected: "已选中 1 条记录 | 已选中 {n} 条记录",
+            edit: "编辑",
+            delete: "删除",
             more: "...",
           },
           reload: {
-            tooltip: "Neu laden",
+            tooltip: "重新加载",
           },
         },
       },

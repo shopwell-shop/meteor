@@ -31,10 +31,10 @@ const { t } = useI18n({
         shopwellAi: "Shopwell AI",
       },
     },
-    de: {
+    zh: {
       "mt-promo-badge": {
-        new: "Neu",
-        beta: "Beta",
+        new: "全新",
+        beta: "测试版",
         shopwellAi: "Shopwell AI",
       },
     },

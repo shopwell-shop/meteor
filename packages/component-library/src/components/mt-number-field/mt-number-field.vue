@@ -241,9 +241,9 @@ export default defineComponent({
           increaseButton: "Increase",
           decreaseButton: "Decrease",
         },
-        de: {
-          increaseButton: "Erhöhen",
-          decreaseButton: "Verringern",
+        zh: {
+          increaseButton: "增大数值",
+          decreaseButton: "减小数值",
         },
       },
     });
