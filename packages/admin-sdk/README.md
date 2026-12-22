@@ -1,5 +1,5 @@
   # meteor-admin-sdk
-[![Tests](https://github.com/shopwell-shop/meteor-admin-sdk/actions/workflows/tests.yml/badge.svg)](https://github.com/shopwell-shop/meteor-admin-sdk/actions/workflows/tests.yml)
+[![Tests](https://github.com/shopwell-shop/meteor/actions/workflows/tests.yml/badge.svg)](https://github.com/shopwell-shop/meteor/actions/workflows/tests.yml)
 [![NPM Package](https://img.shields.io/npm/v/@shopwell-ag/meteor-admin-sdk)](https://www.npmjs.com/package/@shopwell-ag/meteor-admin-sdk)
 
 The `meteor-admin-sdk` is a JavaScript library for all [Shopwell 6](https://github.com/shopwell-shop/platform) App and Plugin developer which want an easy way to extend and customize the administration.

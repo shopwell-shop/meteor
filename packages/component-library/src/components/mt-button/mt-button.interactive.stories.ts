@@ -160,12 +160,12 @@ export const VisualTestLinkButton: MtButtonStory = {
   name: "Redirect to the link",
   args: {
     default: "Go to Shopwell",
-    link: "https://www.shopwell.cn",
+    link: "#",
   },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
 
-    expect(canvas.getByRole("link")).toHaveAttribute("href", "https://www.shopwell.cn");
+    expect(canvas.getByRole("link")).toHaveAttribute("href", "#");
   },
 };
 

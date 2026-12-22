@@ -7,7 +7,7 @@ import MtButton from "@shopwell-ag/meteor-component-library/MtButton";
 <template>
   <mt-card title="Customer details">
     <template #avatar>
-      <mt-avatar name="Max Mustermann" variant="square" />
+      <mt-avatar name="Jane Doe" variant="square" />
     </template>
 
     <template #headerRight>

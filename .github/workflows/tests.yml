@@ -174,33 +174,33 @@ jobs:
           name: nuxt-app--playwright-test-results
           path: examples/nuxt-app/test-results/
 
-  tested-versions:
-    name: tested-versions
-    runs-on: ubuntu-latest
-    outputs:
-      first-version: ${{ steps.versions.outputs.first-version }}
-      latest-version: ${{ steps.versions.outputs.latest-version }}
-      lts-first-version: ${{ steps.versions.outputs.lts-first-version }}
-      lts-latest-version: ${{ steps.versions.outputs.lts-latest-version }}
-    steps:
-      - name: Generate versions
-        id: versions
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          tags="$(git ls-remote --exit-code --refs --sort='version:refname' --tags https://github.com/shopwell-shop/shopwell.git | cut -d/ -f3 | grep -v -i -E '(dev|beta|alpha|rc)')"
-          current="$(printf '%s\n' "$tags" | grep '^v6\.7\.' | head -n1)"
-          latest="$(printf '%s\n' "$tags" | grep '^v6\.7\.' | tail -n1)"
-          lts_first="$(printf '%s\n' "$tags" | grep '^v6\.6\.' | head -n1 || true)"
-          lts_latest="$(printf '%s\n' "$tags" | grep '^v6\.6\.' | tail -n1 || true)"
-          {
-            echo "first-version=$current"
-            echo "latest-version=$latest"
-            echo "lts-first-version=$lts_first"
-            echo "lts-latest-version=$lts_latest"
-          } >> "$GITHUB_OUTPUT"
+  # tested-versions:
+  #   name: tested-versions
+  #   runs-on: ubuntu-latest
+  #   outputs:
+  #     first-version: ${{ steps.versions.outputs.first-version }}
+  #     latest-version: ${{ steps.versions.outputs.latest-version }}
+  #     lts-first-version: ${{ steps.versions.outputs.lts-first-version }}
+  #     lts-latest-version: ${{ steps.versions.outputs.lts-latest-version }}
+  #   steps:
+  #     - name: Generate versions
+  #       id: versions
+  #       env:
+  #         GH_TOKEN: ${{ github.token }}
+  #       shell: bash
+  #       run: |
+  #         set -euo pipefail
+  #         tags="$(git ls-remote --exit-code --refs --sort='version:refname' --tags https://github.com/shopwell-shop/shopwell.git | cut -d/ -f3 | grep -v -i -E '(dev|beta|alpha|rc)')"
+  #         current="$(printf '%s\n' "$tags" | grep '^v6\.7\.' | head -n1)"
+  #         latest="$(printf '%s\n' "$tags" | grep '^v6\.7\.' | tail -n1)"
+  #         lts_first="$(printf '%s\n' "$tags" | grep '^v6\.6\.' | head -n1 || true)"
+  #         lts_latest="$(printf '%s\n' "$tags" | grep '^v6\.6\.' | tail -n1 || true)"
+  #         {
+  #           echo "first-version=$current"
+  #           echo "latest-version=$latest"
+  #           echo "lts-first-version=$lts_first"
+  #           echo "lts-latest-version=$lts_latest"
+  #         } >> "$GITHUB_OUTPUT"
 
   # ats:
   #   name: Acceptance tests
